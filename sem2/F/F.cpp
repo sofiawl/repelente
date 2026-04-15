@@ -4,26 +4,33 @@ using namespace std;
 int main(){
 
 	int n;
-	cin >> n;
+	cin >> n; // 10
 
-	char = c;
+//   v
+// 3 4 3
+//
+// cout 3 4 5 4
+	char c;
 	int idx = 0;
+  int qnt, num;
 	deque<int> deq;
 	while(n>0){
 		cin >> c;
 		switch(c){
 			case 'm':
-				int qnt;
 				cin >> qnt;
-				idx += qnt;
-			case 'i':
-				int qnt, num;
+				idx += qnt; 
+        break;
+			case 'i': 
 				cin >> qnt >> num;
-				deque.insert(num, deq.begin()+idx, deq.begin()+idx+qnt);
-			case 'd':
-				deque.erase(deq.begin()+idx);
+				deq.insert(deq.begin()+idx, qnt, num);
+			  break;
+      case 'd':
+				deq.erase(deq.begin()+idx);
+        break;
 			case 'q':
-				cout << deq[idx];
+				cout << deq[idx] << "\n"; // 3
+        break; 
 		}
 		n--;
 	}
